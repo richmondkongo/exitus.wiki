@@ -1,0 +1,1 @@
+Exitus est un application offrant un dashboard qui présente des KPI concernant les clients d'une banque ou d'une assurance afin dernier ces dernières à avoir une meilleure visibilité concernant ces derniers mais delà d'un dashboard Exitus offre également  des outils prédictifs permettant à la banque ou à l'assurance de savoir si ses clients s'en iront dans les instants avenir.
